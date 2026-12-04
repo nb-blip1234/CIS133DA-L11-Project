@@ -152,3 +152,10 @@ footer {
 footer a {
     color: white;
 }
+
+/* Reset Message Styles */
+#resetMessage {
+    visibility: hidden;
+    font-weight: bold;
+    color: red;
+}
